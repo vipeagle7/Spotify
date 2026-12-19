@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: pixelmusic
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: YTM_BASE
+        value: https://music.youtube.com
+      - key: YT_DLP_PATH
+        value: /usr/local/bin/yt-dlp
